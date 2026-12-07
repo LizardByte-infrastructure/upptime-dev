@@ -1,7 +1,7 @@
 url: https://status.python.org/
-status: up
+status: degraded
 code: 200
-responseTime: 459
-lastUpdated: 2026-12-07T03:58:27.767Z
+responseTime: 22
+lastUpdated: 2026-12-07T15:59:59.834Z
 startTime: 2024-12-22T15:21:08.940Z
 generator: Upptime <https://github.com/upptime/upptime>
