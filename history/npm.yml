@@ -1,7 +1,7 @@
 url: https://status.npmjs.org/
-status: up
+status: degraded
 code: 200
-responseTime: 307
-lastUpdated: 2026-12-10T11:00:23.483Z
+responseTime: 40
+lastUpdated: 2026-12-11T10:53:21.999Z
 startTime: 2024-12-22T15:21:08.378Z
 generator: Upptime <https://github.com/upptime/upptime>
