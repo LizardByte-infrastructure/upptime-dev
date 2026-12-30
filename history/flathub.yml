@@ -1,7 +1,7 @@
 url: https://status.flathub.org/
-status: up
+status: degraded
 code: 200
-responseTime: 179
-lastUpdated: 2026-12-30T03:13:09.394Z
+responseTime: 53
+lastUpdated: 2026-12-30T16:00:55.675Z
 startTime: 2024-12-22T22:55:00.771Z
 generator: Upptime <https://github.com/upptime/upptime>
